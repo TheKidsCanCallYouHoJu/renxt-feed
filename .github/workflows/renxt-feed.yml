@@ -7,9 +7,15 @@ on:
     - cron: "0 5,17 * * *"
       timezone: "America/New_York"
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+    inputs:
+      test_email:
+        description: "Send a test email even if nothing changed"
+        type: boolean
+        default: false
 
 permissions:
   contents: write # save the feed and the grid snapshot back to the repo
+  issues: write # open an issue (which emails you) when something changes
   pages: write # publish to GitHub Pages
   id-token: write # required by the Pages deploy step
   actions: read
@@ -34,6 +40,9 @@ jobs:
           --out docs/feed.xml
           --state data/state.json
           --self-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/feed.xml"
+          --notify-file "$RUNNER_TEMP/alert.md"
+          --mention "${{ github.repository_owner }}"
+          ${{ inputs.test_email && '--notify-test' || '' }}
 
       - name: Save changes to the repo
         run: |
@@ -46,6 +55,19 @@ jobs:
           git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update RE NXT features feed"
           git push
+
+      - name: Email me about new changes (opens an issue)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          alert="$RUNNER_TEMP/alert.md"
+          if [ ! -s "$alert" ]; then
+            echo "Nothing new to report."
+            exit 0
+          fi
+          title="$(head -n 1 "$alert")"
+          tail -n +3 "$alert" > "$RUNNER_TEMP/body.md"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file "$RUNNER_TEMP/body.md"
 
       - name: Package the feed for GitHub Pages
         uses: actions/upload-pages-artifact@v5
