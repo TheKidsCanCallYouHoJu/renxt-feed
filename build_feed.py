@@ -26,7 +26,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from email.utils import format_datetime
-from html import escape
+from html import escape, unescape
 from zoneinfo import ZoneInfo
 
 PAGE_URL = "https://host.nxt.blackbaud.com/renxt-features-grid/"
@@ -286,19 +286,20 @@ def changelog_items(entries, page_url):
             where = " › ".join(x for x in (e.get("tab"), e.get("section")) if x)
             sections.setdefault(where or "Other", []).append(e)
 
-        parts = []
+        parts, md_parts = [], []
         for where, rows in sections.items():
             parts.append(f"<p><strong>{escape(where)}</strong></p><ul>")
+            md_parts.append(f"**{md(where)}**\n")
             for e in rows:
+                feature, field = str(e.get("feature", "")), str(e.get("field", "status"))
+                frm, to = str(e.get("from", "")), str(e.get("to", ""))
                 parts.append(
-                    "<li><strong>{feature}</strong>: {field} changed from <em>{frm}</em> to <em>{to}</em></li>".format(
-                        feature=escape(str(e.get("feature", ""))),
-                        field=escape(str(e.get("field", "status"))),
-                        frm=escape(str(e.get("from", ""))),
-                        to=escape(str(e.get("to", ""))),
-                    )
+                    f"<li><strong>{escape(feature)}</strong>: {escape(field)} changed from "
+                    f"<em>{escape(frm)}</em> to <em>{escape(to)}</em></li>"
                 )
+                md_parts.append(f"- **{md(feature)}**: {md(field)} changed from *{md(frm)}* to *{md(to)}*")
             parts.append("</ul>")
+            md_parts.append("")
 
         count = len(group)
         items.append({
@@ -307,6 +308,7 @@ def changelog_items(entries, page_url):
             "guid": f"renxt-changelog-{when.date().isoformat()}-{short_hash(group)}",
             "date": when,
             "html": "".join(parts),
+            "md": "\n".join(md_parts).strip(),
         })
     return items
 
@@ -324,8 +326,70 @@ def detected_items(detected, page_url):
             "date": datetime.fromisoformat(d["time"]),
             "html": "<p>The grid changed, but no new changelog entry was added.</p>"
                     f"<ul>{shown}</ul>{more}",
+            "md": "The grid changed, but no new changelog entry was added.\n\n"
+                  + "\n".join(f"- {md(line)}" for line in lines[:MAX_DIFF_LINES])
+                  + (f"\n\n…and {len(lines) - MAX_DIFF_LINES} more." if len(lines) > MAX_DIFF_LINES else ""),
         })
     return items
+
+
+# --------------------------------------------------------------------------- notifications
+
+_MD_SPECIAL = re.compile(r"([\\`*_\[\]<>#|~])")
+MAX_ISSUE_BODY = 60000  # GitHub's limit is 65,536 characters
+
+
+def md(text):
+    """Escape text for GitHub Markdown, and keep '@' from pinging anyone."""
+    return _MD_SPECIAL.sub(r"\\\1", str(text)).replace("@", "@​")
+
+
+def read_guids(feed_path):
+    try:
+        with open(feed_path, encoding="utf-8") as f:
+            return {unescape(g) for g in re.findall(r"<guid[^>]*>([^<]+)</guid>", f.read())}
+    except FileNotFoundError:
+        return None
+
+
+def build_notification(items, old_guids, page_url, mention=None, test=False):
+    """Return (title, markdown body) for items not in the previous feed, or None."""
+    items = sorted(items, key=lambda it: (it["date"], it["guid"]), reverse=True)
+    if test:
+        new = items[:1]
+    elif old_guids is None:  # first run: don't announce the whole history
+        return None
+    else:
+        new = [it for it in items if it["guid"] not in old_guids]
+    if not new:
+        return None
+
+    old_days = {g.rsplit("-", 1)[0] for g in (old_guids or ()) if g.startswith("renxt-changelog-")}
+
+    def heading(it):
+        g = it["guid"]
+        updated = g.startswith("renxt-changelog-") and g.rsplit("-", 1)[0] in old_days
+        return it["title"] + (" (updated: more changes were added to this date)" if updated else "")
+
+    if test:
+        title = "Test: RE NXT features grid notifications are working"
+        intro = "This is a test. When the grid changes, you'll get an email like this one. The latest update was:"
+    elif len(new) == 1:
+        title, intro = heading(new[0]), ""
+    else:
+        title = f"RE NXT features grid: {len(new)} new updates"
+        intro = ""
+
+    parts = [intro] if intro else []
+    for it in new:
+        parts.append(f"## {md(heading(it))}\n\n{it['md']}")
+    footer = f"---\n[Open the features grid]({page_url}) · sent by your renxt-feed workflow"
+    if mention:
+        footer += f" · cc @{mention}"
+    body = "\n\n".join(parts)
+    if len(body) > MAX_ISSUE_BODY:
+        body = body[:MAX_ISSUE_BODY] + "\n\n…(cut short; see the feed for the rest)"
+    return title, body + "\n\n" + footer + "\n"
 
 
 def render_rss(items, page_url, self_url=None):
@@ -385,7 +449,14 @@ def main(argv=None):
     ap.add_argument("--page-url", default=PAGE_URL, help=argparse.SUPPRESS)
     ap.add_argument("--bundle", nargs="+", metavar="FILE",
                     help="read the page's script from local file(s) instead of the web (for testing)")
+    ap.add_argument("--notify-file", metavar="FILE",
+                    help="if there are items that weren't in the previous feed, write an alert here "
+                         "(first line: title, then a blank line, then a Markdown body)")
+    ap.add_argument("--notify-test", action="store_true",
+                    help="write a test alert with the latest item, even if nothing is new")
+    ap.add_argument("--mention", metavar="LOGIN", help="GitHub user to cc in the alert")
     args = ap.parse_args(argv)
+    old_guids = read_guids(args.out)  # what the previous run published
 
     if args.bundle:
         sources = args.bundle
@@ -431,6 +502,18 @@ def main(argv=None):
           f"{len(days)} dates (latest: {friendly_date(days[-1]) if days else 'n/a'}); "
           f"{len(snapshot or {})} grid rows; {len(detected)} unlogged-change item(s).")
     print(f"Wrote {args.out} with {len(items)} item(s).")
+
+    if args.notify_file:
+        if os.path.exists(args.notify_file):
+            os.remove(args.notify_file)
+        note = build_notification(items, old_guids, args.page_url, args.mention, args.notify_test)
+        if note:
+            write_atomic(args.notify_file, f"{note[0]}\n\n{note[1]}")
+            print(f"Alert written to {args.notify_file}: {note[0]}")
+        elif old_guids is None:
+            print("No previous feed to compare with, so no alert this time.")
+        else:
+            print("Nothing new since the last run; no alert.")
 
 
 if __name__ == "__main__":
