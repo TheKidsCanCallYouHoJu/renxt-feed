@@ -1,0 +1,57 @@
+name: Update RE NXT features feed
+
+on:
+  schedule:
+    # 5:00 AM and 5:00 PM Eastern; GitHub adjusts for daylight saving time.
+    # Scheduled runs can start a few minutes late when GitHub is busy.
+    - cron: "0 5,17 * * *"
+      timezone: "America/New_York"
+  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write # save the feed and the grid snapshot back to the repo
+  pages: write # publish to GitHub Pages
+  id-token: write # required by the Pages deploy step
+  actions: read
+
+concurrency:
+  group: renxt-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}feed.xml
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Build feed
+        run: >
+          python3 build_feed.py
+          --out docs/feed.xml
+          --state data/state.json
+          --self-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/feed.xml"
+
+      - name: Save changes to the repo
+        run: |
+          git add docs/feed.xml data/state.json
+          if git diff --cached --quiet; then
+            echo "No changes since the last run."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update RE NXT features feed"
+          git push
+
+      - name: Package the feed for GitHub Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
