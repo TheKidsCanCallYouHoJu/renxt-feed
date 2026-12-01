@@ -174,11 +174,25 @@ def extract_data(js_texts):
     return changelog, modules
 
 
+DATE_FORMATS = ("%B %d %Y", "%b %d %Y", "%d %B %Y", "%m/%d/%Y", "%Y-%m-%d")
+
+
 def parse_date(text):
-    try:
-        return datetime.strptime(text.strip(), "%B %d, %Y")
-    except (ValueError, AttributeError):
-        return None
+    """Parse changelog dates, tolerating typos like "July 6 2026" or "Nov. 3rd, 2026"."""
+    s = re.sub(r"[,.]", " ", str(text or ""))
+    s = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bSept\b", "Sep", s, flags=re.IGNORECASE)
+    s = " ".join(s.split())
+    for fmt in DATE_FORMATS:
+        try:
+            return datetime.strptime(s, fmt)
+        except ValueError:
+            pass
+    return None
+
+
+def friendly_date(day):
+    return f"{day:%B} {day.day}, {day.year}"
 
 
 # --------------------------------------------------------------------------- grid snapshot
@@ -249,14 +263,23 @@ def diff_snapshots(old, new):
 # --------------------------------------------------------------------------- feed
 
 def changelog_items(entries, page_url):
+    # Parse each entry's date. If one can't be read at all, borrow the date of the
+    # nearest readable entry (the changelog is listed newest first).
+    parsed = [parse_date(e.get("date")) for e in entries]
+    for i, day in enumerate(parsed):
+        if day is None:
+            before = next((d for d in reversed(parsed[:i]) if d), None)
+            after = next((d for d in parsed[i + 1:] if d), None)
+            parsed[i] = before or after or datetime(1970, 1, 1)
+
     by_date = {}
-    for entry in entries:
-        by_date.setdefault(str(entry.get("date", "")).strip(), []).append(entry)
+    for entry, day in zip(entries, parsed):
+        by_date.setdefault(day, []).append(entry)
 
     items = []
-    for date_text, group in by_date.items():
-        day = parse_date(date_text)
-        when = (day or datetime(1970, 1, 1)).replace(hour=12, tzinfo=EASTERN)
+    for day, group in by_date.items():
+        date_text = friendly_date(day)
+        when = day.replace(hour=12, tzinfo=EASTERN)
 
         sections = {}
         for e in group:
@@ -399,9 +422,13 @@ def main(argv=None):
     items = changelog_items(changelog, args.page_url) + detected_items(detected, args.page_url)
     write_atomic(args.out, render_rss(items, args.page_url, args.self_url))
 
-    dates = sorted({e.get("date") for e in changelog}, key=lambda d: parse_date(d) or datetime.min)
+    days = sorted({d for d in (parse_date(e.get("date")) for e in changelog) if d})
+    unreadable = sorted({str(e.get("date")) for e in changelog if not parse_date(e.get("date"))})
+    if unreadable:
+        print(f"NOTE: couldn't read these changelog dates, used the nearest entry's date: {unreadable}",
+              file=sys.stderr)
     print(f"Read {len(sources)} script file(s); {len(changelog)} changelog entries across "
-          f"{len(dates)} dates (latest: {dates[-1] if dates else 'n/a'}); "
+          f"{len(days)} dates (latest: {friendly_date(days[-1]) if days else 'n/a'}); "
           f"{len(snapshot or {})} grid rows; {len(detected)} unlogged-change item(s).")
     print(f"Wrote {args.out} with {len(items)} item(s).")
 
