@@ -1,0 +1,3817 @@
+{
+ "changelog_sha": "94b7279abf25",
+ "detected": [],
+ "grid": {
+  "Actions / Actions": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Actions / Action tracks (now called Engagement Strategies)": [
+   "complete",
+   "planned",
+   "f6b933233632"
+  ],
+  "Actions / Actions / Assign to fundraisers": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Attachments": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Category/type": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Custom fields": [
+   "complete",
+   "complete",
+   "555420412ce5"
+  ],
+  "Actions / Actions / Date/time": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Integration with email": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Link to constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Link to proposals": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Location": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Notes (on Actions)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Actions / Track actions with constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Data health": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Data health / Address health": [
+   "complete",
+   "complete",
+   "5a8a79d8f3a5"
+  ],
+  "Actions / Data health / Automated DeceasedFinder": [
+   "partially",
+   "complete",
+   "93decf69fda4"
+  ],
+  "Actions / Data health / Automated EmailFinder": [
+   "partially",
+   "planned",
+   "23426c1edfbf"
+  ],
+  "Actions / Data health / Automated PhoneFinder": [
+   "partially",
+   "planned",
+   "bc540fb28d1f"
+  ],
+  "Actions / Data health / Credit card updater": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Data health / Data heath scorecard": [
+   "complete",
+   "complete",
+   "bc540fb28d1f"
+  ],
+  "Actions / Data health / Deceased health": [
+   "complete",
+   "complete",
+   "9e72b23b605f"
+  ],
+  "Actions / Data health / Gender append": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Data health / Giving score": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Actions / Data health / Phone health": [
+   "complete",
+   "partially",
+   "752b381afa70"
+  ],
+  "Actions / Duplicate Management": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Duplicate Management / Delete duplicate records during merge": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / Detect duplicate records": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / Duplicate Donor record warning/management": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / Import duplicate detection": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Duplicate Management / List records to review potential duplicates & select data to merge": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / One off duplicate detection": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / Save constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / System wide duplicate detection": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Duplicate Management / Utility to facilitate merges": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Actions / Education (Alumni)": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Education (Alumni) / Campus": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Class of": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Custom fields": [
+   "complete",
+   "complete",
+   "555420412ce5"
+  ],
+  "Actions / Education (Alumni) / Date from/to": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Fraternity/sorority": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Institution": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Is primary education (replaced by Primary alumni information)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Known name": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Education (Alumni) / Majors": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Minors": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Notes (replaced by Summary notes)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / School type": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Education (Alumni) / Status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / General": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / General / Audit - Date Added/Date Changed": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / General / Batch entry - enter new constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / General / Load defaults from existing sets": [
+   "complete",
+   "2027",
+   "893c7257d64e"
+  ],
+  "Actions / General / Set password expiration, user notification of expiration, lockouts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Memberships / Active membership status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Add Membership info to constituent record": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Attributes": [
+   "complete",
+   "complete",
+   "555420412ce5"
+  ],
+  "Actions / Memberships / Benefits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Categories": [
+   "complete",
+   "planned",
+   "08b3f8dd3a50"
+  ],
+  "Actions / Memberships / Credited to": [
+   "complete",
+   "complete",
+   "100ccc408df8"
+  ],
+  "Actions / Memberships / Drop lapsed members": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Memberships / Expiration": [
+   "complete",
+   "complete",
+   "136b28141390"
+  ],
+  "Actions / Memberships / Generate Barcode for membership cards; export": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Memberships / Gifts of membership": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / History": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Lifetime": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Linked gifts": [
+   "complete",
+   "complete",
+   "afd34da7226f"
+  ],
+  "Actions / Memberships / Manage membership programs and categories": [
+   "complete",
+   "planned",
+   "ae829c08f5ed"
+  ],
+  "Actions / Memberships / Notes (on Membership)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Online membership form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Memberships / Recurring payment as gift on online membership form": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Memberships / Reminder renewal notices": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Memberships / Renewals": [
+   "complete",
+   "planned",
+   "8b6b4e0c0772"
+  ],
+  "Actions / Memberships / Scanning for membership": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Actions / Memberships / Upgrades": [
+   "complete",
+   "planned",
+   "27dc17b9a003"
+  ],
+  "Actions / Prospect": [
+   "none",
+   "complete",
+   ""
+  ],
+  "Actions / Prospect / Notes (on Prospect)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Prospect / Philanthropic Interests": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Prospect / Proposal notes": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Prospect / Proposals/Opportunities": [
+   "complete",
+   "complete",
+   "b90bff3150ec"
+  ],
+  "Actions / Prospect / Prospect status and classification": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Actions / Prospect / Ratings": [
+   "complete",
+   "complete",
+   "877358fc8001"
+  ],
+  "Actions / Prospect / Record information": [
+   "complete",
+   "partially",
+   "b4c77ab723bb"
+  ],
+  "Actions / Records": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Records / Activity timeline/Chronology": [
+   "complete",
+   "partially",
+   "bd29de3978cb"
+  ],
+  "Actions / Records / Add/Edit": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Address - County": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Records / Address - Custom field": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Records / Address - Region": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Records / Address Coding Accuracy Support System (CASS) details": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Address source": [
+   "complete",
+   "partially",
+   "d44d3d141828"
+  ],
+  "Actions / Records / Addresses": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Age/date of birth": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Aliases": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Alternate ID (formerly Social Security Number)": [
+   "complete",
+   "planned",
+   "d50123b04131"
+  ],
+  "Actions / Records / Anonymous donor status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Apply automated action workflow": [
+   "complete",
+   "complete",
+   "61e0713d5a40"
+  ],
+  "Actions / Records / Assigned fundraisers": [
+   "complete",
+   "complete",
+   "f2902fe35e50"
+  ],
+  "Actions / Records / Attachments": [
+   "complete",
+   "complete",
+   "d6b15722ebc4"
+  ],
+  "Actions / Records / Bank relationships/accounts": [
+   "complete",
+   "undecided",
+   "e440f92274e5"
+  ],
+  "Actions / Records / Birthplace": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Comments on Email and Phone Type": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Records / Consent records": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Consent records / Consent - No Response Preference": [
+   "complete",
+   "partially",
+   "d0611e558d16"
+  ],
+  "Actions / Records / Constituent ID": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Constituent codes": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Contributions": [
+   "complete",
+   "complete",
+   "1fe7c523ec65"
+  ],
+  "Actions / Records / Convert constituent type (individual ↔ organization)": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Records / Credit cards": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Custom fields": [
+   "complete",
+   "partially",
+   "555420412ce5"
+  ],
+  "Actions / Records / Custom ratings": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Deceased status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Display name": [
+   "complete",
+   "partially",
+   "e05356fc9174"
+  ],
+  "Actions / Records / Email addresses": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Employee headcount": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Estimated assets from Target Analytics": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Ethnicity": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Event participation details": [
+   "complete",
+   "complete",
+   "ba38b5c2a3c8"
+  ],
+  "Actions / Records / Financial information": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / First, latest, and greatest gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Former name": [
+   "complete",
+   "complete",
+   "0e986f06babf"
+  ],
+  "Actions / Records / Fundraiser status": [
+   "complete",
+   "complete",
+   "31967243fe44"
+  ],
+  "Actions / Records / Gender": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Giving Score from Target Analytics": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Giving committed but not paid": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Giving history": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Giving preferences": [
+   "complete",
+   "complete",
+   "0f966948ed0e"
+  ],
+  "Actions / Records / Giving received": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Inactive status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Income level": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Industry": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Info source": [
+   "complete",
+   "planned",
+   "7e20540d16a0"
+  ],
+  "Actions / Records / Lifetime giving": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Link to appeals": [
+   "complete",
+   "complete",
+   "ba38b5c2a3c8"
+  ],
+  "Actions / Records / Link to user account": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Manage alert": [
+   "complete",
+   "complete",
+   "6e2f5e447230"
+  ],
+  "Actions / Records / Marital status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Matching gift records": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Matching gifts - Organization matches gift": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Membership details": [
+   "complete",
+   "complete",
+   "b19a0a108913"
+  ],
+  "Actions / Records / Name formats": [
+   "complete",
+   "complete",
+   "83b3f7498da6"
+  ],
+  "Actions / Records / NetCommunity online activity": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Actions / Records / Notes (on Records)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Online presence": [
+   "complete",
+   "complete",
+   "a89c45bdba6d"
+  ],
+  "Actions / Records / Parent corporation": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Phone numbers": [
+   "complete",
+   "partially",
+   "87fa677c5bdf"
+  ],
+  "Actions / Records / Preferred name": [
+   "complete",
+   "complete",
+   "71d34bbcf15a"
+  ],
+  "Actions / Records / Primary business relationship": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Receipt type preference": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Actions / Records / Relationship - Add/Edit": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Relationship - Birthdate and age": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Relationship - Change non-constituent relationship to a full constituent": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Relationship - Contact information": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Relationship - Contact type": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Records / Relationship - Custom fields": [
+   "complete",
+   "2027",
+   "555420412ce5"
+  ],
+  "Actions / Records / Relationship - Deceased status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Relationship - Industry": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Records / Relationship - Name formats": [
+   "complete",
+   "complete",
+   "410dfcf77d31"
+  ],
+  "Actions / Records / Relationship - Profession": [
+   "complete",
+   "planned",
+   "cbd910e47a5d"
+  ],
+  "Actions / Records / Relationship - View all relationships": [
+   "complete",
+   "planned",
+   "7e20540d16a0"
+  ],
+  "Actions / Records / Relationship - View reciprocal relationships": [
+   "complete",
+   "planned",
+   "7e20540d16a0"
+  ],
+  "Actions / Records / Relationships": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Religion": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Soft credits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Solicit codes": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Subsidiaries": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Tabbed constituent record layout": [
+   "complete",
+   "planned",
+   "e58a169d73d4"
+  ],
+  "Actions / Records / Target Analytics wealth ratings": [
+   "complete",
+   "complete",
+   "16c1c763ccf6"
+  ],
+  "Actions / Records / Target giving level": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Tributes": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / View primary employment": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Records / Years giving, in total and consecutively": [
+   "complete",
+   "partially",
+   "ccb4eb8a2272"
+  ],
+  "Actions / Search constituent records by": [
+   "none",
+   "complete",
+   ""
+  ],
+  "Actions / Search constituent records by / Advanced Constituent Search": [
+   "complete",
+   "2027",
+   "7745732d7ac6"
+  ],
+  "Actions / Search constituent records by / Alias": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Alternate ID (formerly Social Security Number)": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Bank account number": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Class year": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Credit card number": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Lookup ID": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Mailing address": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Membership ID": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Multiple data points": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Name": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Nickname": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / Spouse's name": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / With soundalikes": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Search constituent records by / With wildcards": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Volunteer": [
+   "none",
+   "none",
+   ""
+  ],
+  "Actions / Volunteer / Add timesheet and link to constituent record": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Basic information on constituent record": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Actions / Volunteer / Configure volunteer info": [
+   "complete",
+   "planned",
+   "351f827d860c"
+  ],
+  "Actions / Volunteer / Connect Volunteers to Events": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Create job record to constituent record": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Custom fields": [
+   "complete",
+   "partially",
+   "555420412ce5"
+  ],
+  "Actions / Volunteer / Details": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Find Active Volunteers": [
+   "complete",
+   "planned",
+   "1f033f911360"
+  ],
+  "Actions / Volunteer / Jobs": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Link to constituent record": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Match volunteers to job on constituent record": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Set Volunteer attributes": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Time sheet batches": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Actions / Volunteer / Volunteer activity": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Volunteer emergency contact": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Actions / Volunteer / Volunteer vehicle information": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Admin information and controls": [
+   "none",
+   "none",
+   ""
+  ],
+  "Admin information and controls / Admin information and controls / Customize user homepage (favorites)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Admin information and controls / Admin information and controls / Default settings for records": [
+   "complete",
+   "planned",
+   "d2e7d945f14c"
+  ],
+  "Admin information and controls / Admin information and controls / Manage international addresses, currencies, etc.": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Admin information and controls / Queue and manage automated processes": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Admin information and controls / Admin information and controls / System statistics": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Automated workflows": [
+   "none",
+   "none",
+   ""
+  ],
+  "Admin information and controls / Automated workflows / Action assignments": [
+   "complete",
+   "complete",
+   "e4c23569810c"
+  ],
+  "Admin information and controls / Business rules": [
+   "none",
+   "none",
+   ""
+  ],
+  "Admin information and controls / Business rules / Alumni options": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Basic table management": [
+   "partially",
+   "complete",
+   "af4a6b7851af"
+  ],
+  "Admin information and controls / Business rules / Blackbaud Payment Services (BBPS) credentials": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Admin information and controls / Business rules / Change fiscal terms": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Consent management": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Admin information and controls / Business rules / Custom field management": [
+   "complete",
+   "complete",
+   "40c4a6824985"
+  ],
+  "Admin information and controls / Business rules / Deceased options": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Enter the current date as deceased": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Make the spouse an acknowledgee on the tribute for the deceased": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Mark the deceased constituent an Honor/Memorial": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Prompt to update the spouse addressee/salutations": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Soft credit the deceased for gifts given by spouse": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Deceased options - Soft credit the spouse for all past gifts given by the deceased": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Email options": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Field characteristics/required fields": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Admin information and controls / Business rules / ID generation": [
+   "complete",
+   "partially",
+   "5b2ba2258192"
+  ],
+  "Admin information and controls / Business rules / Mail options": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Membership options - Activity options": [
+   "complete",
+   "2027",
+   "65cb13dfc324"
+  ],
+  "Admin information and controls / Business rules / Membership options - General options": [
+   "complete",
+   "2027",
+   "65cb13dfc324"
+  ],
+  "Admin information and controls / Business rules / Password expiration and account lockout": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / Queue options": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / System options": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Admin information and controls / Business rules / User-defined rules": [
+   "complete",
+   "2027",
+   "ac8e2d0e0090"
+  ],
+  "Admin information and controls / Global changes": [
+   "none",
+   "none",
+   "2d250728c7bb"
+  ],
+  "Admin information and controls / Global changes / Add/change many fields at once": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Create table entries": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Globally add records": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Globally change fields on most record types": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Globally delete field information": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Globally write off pledges": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Global changes / Send email and global add action/appeal at once": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Import": [
+   "none",
+   "none",
+   ""
+  ],
+  "Admin information and controls / Import / Create gift batches during import (gift records only)": [
+   "complete",
+   "planned",
+   "c69d7a94100b"
+  ],
+  "Admin information and controls / Import / Import or update most record types from an external file": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Import / Manually map/override field mappings": [
+   "complete",
+   "planned",
+   "4f37d895e84f"
+  ],
+  "Admin information and controls / Import / Migrate existing import definitions from database view": [
+   "complete",
+   "never",
+   "7059e9e3677f"
+  ],
+  "Admin information and controls / Import / Provide import templates (downloadable header files)": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Admin information and controls / Import / Query records created/updated by an import": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Admin information and controls / Import / Review and resolve import exceptions": [
+   "complete",
+   "undecided",
+   "4e24a52cf4cd"
+  ],
+  "Admin information and controls / Import / Supported import file formats": [
+   "partially",
+   "undecided",
+   "4879179c9f8d"
+  ],
+  "Admin information and controls / Import / Validate imports before processing": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Admin information and controls / Security and user management": [
+   "none",
+   "none",
+   ""
+  ],
+  "Admin information and controls / Security and user management / Feature level security": [
+   "partially",
+   "partially",
+   ""
+  ],
+  "Admin information and controls / Security and user management / Manage users": [
+   "partially",
+   "partially",
+   ""
+  ],
+  "Admin information and controls / Security and user management / Permissions": [
+   "partially",
+   "partially",
+   "40e74c988095"
+  ],
+  "Admin information and controls / Security and user management / Record level security": [
+   "complete",
+   "partially",
+   "6c5189934c5d"
+  ],
+  "Admin information and controls / Security and user management / Security groups": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Appeal records": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / Appeal records / Package performance advanced metrics": [
+   "complete",
+   "complete",
+   "0b69d1909685"
+  ],
+  "Batch / Appeal records / Package performance columns": [
+   "complete",
+   "complete",
+   "ce881b37f471"
+  ],
+  "Batch / Batch": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / Batch / Batch entry for one-time gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Batch entry for pledges and pledge payments": [
+   "complete",
+   "complete",
+   "533f72d75f9d"
+  ],
+  "Batch / Batch / Batch entry for recurring gifts and recurring gift payments": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Batch templates": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Benefits - Add in batch": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Delete batches": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Exception management": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Link gift payment to event": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Matching gift types/ Workflows": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Planned gift types/workflows": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Pledge overpayment processing": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Batch / Send reminders checkbox on template pledge batches": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Batch / Soft credits (batch)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Splits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / Tribute - Add in batch": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Batch / View General Ledger distribution": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Campaign": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / Campaign / Add/Edit/List": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Campaign / Assign appeals": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / Assign event": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / Assign funds": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / Attachments": [
+   "complete",
+   "complete",
+   "d6b15722ebc4"
+  ],
+  "Batch / Campaign / Custom Fields": [
+   "complete",
+   "complete",
+   "24a2deefe923"
+  ],
+  "Batch / Campaign / Fundraisers": [
+   "complete",
+   "partially",
+   "f2902fe35e50"
+  ],
+  "Batch / Campaign / Giving hierarchy": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / Globally inactivate campaigns, funds, appeals, events": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Campaign / Goals - track and set": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Campaign / Restricted funds and appeals": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / View and edit record details": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Campaign / View gifts in campaign": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / Funds / Assign appeals": [
+   "complete",
+   "complete",
+   "e7c095ce1c9e"
+  ],
+  "Batch / Funds / Assign campaigns": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Funds / Attachments": [
+   "complete",
+   "complete",
+   "d6b15722ebc4"
+  ],
+  "Batch / Funds / Custom Fields": [
+   "complete",
+   "complete",
+   "24a2deefe923"
+  ],
+  "Batch / Funds / Display Campaign, Fund and Appeal IDs as well as Description": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Financial Edge NXT integration": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Fund management - Add/Edit/List": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Fund relationships with constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Fundraisers": [
+   "complete",
+   "partially",
+   "5c0cf2e270ec"
+  ],
+  "Batch / Funds / General Ledger distribution": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Giving hierarchy": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Funds / Restrict/default campaigns and appeals": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Funds / Set goals": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Funds / Track goals": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Funds / View and edit record details": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Funds / View fund summary": [
+   "complete",
+   "complete",
+   "9fd10c93b98a"
+  ],
+  "Batch / Funds / View gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records": [
+   "none",
+   "none",
+   "5316130156dc"
+  ],
+  "Batch / Gift records / Assign appeal": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Gift records / Assign event": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Batch / Gift records / Assign fund": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Assign membership": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Batch / Gift records / Benefits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Currency details": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Batch / Gift records / Custom Fields": [
+   "complete",
+   "complete",
+   "24a2deefe923"
+  ],
+  "Batch / Gift records / Edit gift details": [
+   "complete",
+   "complete",
+   "0ac100b25a03"
+  ],
+  "Batch / Gift records / Fundraiser credits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / General Ledger Distributions": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Gift Aid": [
+   "complete",
+   "partially",
+   "d23706ce0ee6"
+  ],
+  "Batch / Gift records / Gift adjustments": [
+   "complete",
+   "complete",
+   "7d6f24ff4943"
+  ],
+  "Batch / Gift records / Gift splits": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Gift-in-kind": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Mark anonymous": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Matching gift pledges and payments": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Notes (on Gift Record)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / One-time gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Other gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Planned gifts": [
+   "complete",
+   "complete",
+   "02d53c30ebe8"
+  ],
+  "Batch / Gift records / Pledges and pledge payments": [
+   "complete",
+   "partially",
+   "2a5b88b0c7b7"
+  ],
+  "Batch / Gift records / Recurring gifts and payments": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Search for individual gift record": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Batch / Gift records / Single Euro Payments Area (SEPA)": [
+   "complete",
+   "2027",
+   "d23706ce0ee6"
+  ],
+  "Batch / Gift records / Soft credits on gift records": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Stock or property": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Gift records / Tributes": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / International": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / International / Gift Aid": [
+   "complete",
+   "partially",
+   "f3e140cb6b4d"
+  ],
+  "Batch / International / Gift Aid / Display Gift Aid ineligibility reason on gift records": [
+   "complete",
+   "complete",
+   "74853d1ad44a"
+  ],
+  "Batch / International / Gift Aid / Set Gift Aid submission criteria": [
+   "complete",
+   "planned",
+   "c1a8b4061004"
+  ],
+  "Batch / Post to general ledger": [
+   "none",
+   "none",
+   ""
+  ],
+  "Batch / Post to general ledger / Configure integration settings with Financial Edge NXT": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Batch / Post to general ledger / Configure journal references": [
+   "complete",
+   "complete",
+   "6291ed96dd40"
+  ],
+  "Batch / Post to general ledger / Set default GL account numbers": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Custom reports": [
+   "none",
+   "none",
+   ""
+  ],
+  "Custom reports / Custom reports / Custom crystal reports": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Dashboard builder": [
+   "none",
+   "none",
+   ""
+  ],
+  "Custom reports / Dashboard builder / Dashboard page elements": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Dashboard builder / Shared dashboards": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Exports": [
+   "none",
+   "none",
+   ""
+  ],
+  "Custom reports / Exports / Add/Edit": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Exports / Basic list export": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Exports / Convert existing database view exports": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Exports / Export categories": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Exports / Export format: MDB": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Exports / Export formats: CSV, XLXS": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Exports / Export formats: XLS, MS Word, MS Access, RTF, TXT, XML, HTML": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Exports / Export from nearly all record types and fields": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Custom reports / Exports / Field-level criteria to export the same field with multiple filters": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Exports / Head of household processing": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Custom reports / Exports / Mail merge through export": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Exports / Rename column headers": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Exports / Summary information": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Query and lists": [
+   "none",
+   "none",
+   ""
+  ],
+  "Custom reports / Query and lists / Add or exclude individual constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / And, or, parenthesis supported": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Build a new list": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Categories/foldering": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Copying values into query from spreadsheet": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Creating lists/functions within other functions": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Export file as MDB format": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Custom reports / Query and lists / Export in formats other than csv": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Custom reports / Query and lists / Export to csv": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Giving Score queries": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Query and lists / Import ID and System Record ID fields in queries": [
+   "complete",
+   "complete",
+   "0f7a42e2c1b0"
+  ],
+  "Custom reports / Query and lists / Managed constituent lists": [
+   "complete",
+   "complete",
+   "aa715fe96213"
+  ],
+  "Custom reports / Query and lists / Median and mode summary fields": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Query and lists / Merge queries - AND, OR, SUB, XOR": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / NetCommunity fields": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Query and lists / Save as static query": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Select from query": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Soft Credit/Matching Gift Flag field in Gift queries": [
+   "never",
+   "complete",
+   "b6e968827c50"
+  ],
+  "Custom reports / Query and lists / Soft credit matching gifts in query processing": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Static results": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Query and lists / Visual Basic (VBA) fields": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type": [
+   "none",
+   "none",
+   "1ba7c8421800"
+  ],
+  "Custom reports / Report filters and columns by record type / Actions": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Appeals": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Campaigns": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Constituents": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Events": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Funds": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Opportunities": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Custom reports / Report filters and columns by record type / Participants": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports": [
+   "none",
+   "none",
+   ""
+  ],
+  "Custom reports / Standard Reports / Action reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Action reports / Action Detail Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Action reports / Action Summary Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Action reports / Advocacy Detail Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Action reports / Tickler Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Actual vs. Target Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Alumni Class Analysis": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Appeals Analysis": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Comparative Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Consecutive Years Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Donor Category Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / First/Greatest/Latest Gift Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Giving Score Control Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / LYBUNT Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Multiple Year Campaign Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / New Donors Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Non-Contributors Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Online vs. Offline Giving Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Parent Class Analysis": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / SYBUNT Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Solicitor Comparison Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Solicitor Goal Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Solicitor Performance Analysis": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / Top Donors Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Analytical reports / VSE Survey Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Comparison Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Cost Breakdown": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Detail Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Goal Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Performance Analysis": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Summary List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Comparison Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Detail Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Fund Analysis Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Gift Analysis": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Goal Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Performance Analysis": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Progress Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Ranking Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Status Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Summary List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Designation Comparison Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Designation Detail by Agency Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Comparison Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Detail Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Goal Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Performance Analysis": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Summary List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Campaign, fund, appeal reports / Pivot Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports / Advocacy Tallies": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports / Comparisons and Summaries": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports / Recurring Gift Statistical Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports / Statistical Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Demographical and statistical reports / Tallies": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Event management reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Dinner Preferences": [
+   "complete",
+   "supported-elsewhere",
+   "5d126fac2178"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Event Expense Report": [
+   "complete",
+   "supported-elsewhere",
+   "ff7077e6a967"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Event Income Report": [
+   "complete",
+   "supported-elsewhere",
+   "5615dd7d7af9"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Event Lists": [
+   "complete",
+   "supported-elsewhere",
+   "157b61137cbf"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Event Management Summary - Form": [
+   "complete",
+   "supported-elsewhere",
+   "1d909fab2afa"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Event Summary Report": [
+   "complete",
+   "supported-elsewhere",
+   "ed84cbfe8b3c"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Lodging Information": [
+   "complete",
+   "supported-elsewhere",
+   "d70bceb76d3f"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Registration Fees Due Report": [
+   "complete",
+   "supported-elsewhere",
+   "9f0c7fc9b890"
+  ],
+  "Custom reports / Standard Reports / Event management reports / Seating Arrangements": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Standard Reports / Event management reports / Seating Validation Report": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Standard Reports / Event management reports / Sporting Event Roster": [
+   "complete",
+   "supported-elsewhere",
+   "c38af88b7379"
+  ],
+  "Custom reports / Standard Reports / Financial reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Financial reports / Account Distribution Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Adjusted Gift Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Annual Statement Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Batch Control Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Batch Validation Report": [
+   "complete",
+   "complete",
+   "f8bd8562b867"
+  ],
+  "Custom reports / Standard Reports / Financial reports / Cash Receipts Journal": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Constituent Giving History": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / EFT Participation Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Expected Maturity Year Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / General Ledger Audit Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Generate R68 (New Gift Aid) Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Detail and Summary Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Entry Validation": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Appeal": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Break Down": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Campaign": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Constituent": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Fund": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Summary Honor/Memorial": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gift Tax Detail and Summary Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Gifts-in-Kind Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Global Write-off": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Journal": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Matching Gift Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Other Gifts Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Planned Gifts Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Pledge Receivables": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Recurring Gift Amendment Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Recurring Gift Missed Payment Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Rerun Tax Claims": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Stock Gain/Loss Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Financial reports / Tax Claim Breakdown Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Membership reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Comparative Membership Statistics": [
+   "complete",
+   "planned-elsewhere",
+   "d80b6b286363"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Dropped Lapsed Members": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Standard Reports / Membership reports / Dropped Member Report": [
+   "complete",
+   "planned-elsewhere",
+   "737a7bb9a06c"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Expired Membership Report": [
+   "complete",
+   "planned-elsewhere",
+   "986f1ea6456d"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Joint Member/Card List Report": [
+   "complete",
+   "planned-elsewhere",
+   "421729bc44c1"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Lapsed Member Report": [
+   "complete",
+   "planned-elsewhere",
+   "6d8ef99f87f6"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Membership Dues Report": [
+   "complete",
+   "planned-elsewhere",
+   "a612853fb3bd"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Membership Given By Report": [
+   "complete",
+   "planned-elsewhere",
+   "05546d16f3cb"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Membership List/Directory": [
+   "complete",
+   "planned-elsewhere",
+   "4fff9a02eea9"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Membership Statistics by Category": [
+   "complete",
+   "planned-elsewhere",
+   "82334f7b0b92"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Month/Year Statistical Analysis": [
+   "complete",
+   "planned-elsewhere",
+   "2100d9794768"
+  ],
+  "Custom reports / Standard Reports / Membership reports / New Member Report": [
+   "complete",
+   "planned-elsewhere",
+   "496f7023e313"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Rejoin Report": [
+   "complete",
+   "planned-elsewhere",
+   "cf6da6792e17"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Remaining Card Value Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Membership reports / Renewal Projection Report": [
+   "complete",
+   "planned-elsewhere",
+   "55d9bc471c18"
+  ],
+  "Custom reports / Standard Reports / Membership reports / Renewal Report": [
+   "complete",
+   "planned-elsewhere",
+   "99c77ccf2da9"
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Activity Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Campaign Report": [
+   "complete",
+   "deferred",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Cash Flow Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Cash Receipts Journal Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Not Paid Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Past Due Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Pledge Status Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Recurring Gift Amendment Report": [
+   "complete",
+   "deferred",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Recurring Gift Missed Payment Report": [
+   "complete",
+   "deferred",
+   ""
+  ],
+  "Custom reports / Standard Reports / Pledge and Recurring Gift reports / Written-Off Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Alumni Class List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Appeal Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Campaign Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Constituent Directory": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Constituent Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Event Profile": [
+   "complete",
+   "supported-elsewhere",
+   "6c3a0a2f94b6"
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Fund Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Grandparent Directory": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Honor/Memorial Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Individual Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Mapping Parameters": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / MatchFinder Organization Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Membership Category Profile": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Organization Profile": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Parent Directory": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Professional Directory": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Structure Summary Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Profiles, lists, and directories / Target Analytics Scores List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Prospect research reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Prospect research reports / Outstanding Proposal Report": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Prospect research reports / Proposal Analysis Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Prospect research reports / Proposal Follow-Up Report": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Custom reports / Standard Reports / Prospect research reports / Proposal Pipeline Summary": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Tribute reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Tribute reports / Honor/Memorial Contributors List": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Tribute reports / Honor/Memorial Directory": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Tribute reports / Honor/Memorial Gift Report": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Custom reports / Standard Reports / Tribute reports / Honor/Memorial Summary List": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Custom reports / Standard Reports / Volunteer reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Courses and Training Report": [
+   "complete",
+   "planned-elsewhere",
+   "6e7f491746d7"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Future Awards Report": [
+   "complete",
+   "planned-elsewhere",
+   "465f9afc0593"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Job Assignment Summary": [
+   "complete",
+   "planned-elsewhere",
+   ""
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Time Sheet Report": [
+   "complete",
+   "planned-elsewhere",
+   "9c96abe8dae3"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Volunteer Awards Report": [
+   "complete",
+   "planned-elsewhere",
+   "a983eaf4beb5"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Volunteer Job Assignments Report": [
+   "complete",
+   "planned-elsewhere",
+   "de87c102d004"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Volunteer Match List Report": [
+   "complete",
+   "planned-elsewhere",
+   "7738fbc38a3c"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Volunteer Skills and Experience Report": [
+   "complete",
+   "planned-elsewhere",
+   "5e814dd080e1"
+  ],
+  "Custom reports / Standard Reports / Volunteer reports / Volunteer Summary Report": [
+   "complete",
+   "planned-elsewhere",
+   "d09fb01f630f"
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports": [
+   "none",
+   "none",
+   "0309ba1e578e"
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Agency Account Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Agency Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Company Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Employee (Donor) Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Parent/Subsidiary Pledge Tracking Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Payout Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Pledge Envelope Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Custom reports / Standard Reports / Workplace Giving reports / Pledge Report": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Day of Event / Day of Event": [
+   "none",
+   "none",
+   ""
+  ],
+  "Day of Event / Day of Event / Add single/Walkup participants": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record": [
+   "none",
+   "none",
+   ""
+  ],
+  "Day of Event / Event Record / Actions": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Day of Event / Event Record / Appeal": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Attachments": [
+   "complete",
+   "complete",
+   "ceb85c5b450c"
+  ],
+  "Day of Event / Event Record / Benefits": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Event Record / Custom fields": [
+   "complete",
+   "complete",
+   "24a2deefe923"
+  ],
+  "Day of Event / Event Record / Event capacity": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Event goal": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Event search": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Expenses": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Expenses - Financial Edge mapping": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Event Record / Notes": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Day of Event / Event Record / Set up prices/fees": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Event Record / Volunteer jobs": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Day of Event / Online Registration": [
+   "none",
+   "none",
+   ""
+  ],
+  "Day of Event / Online Registration / Accept additional donation": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Accept credit card payment": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Accept direct debit for payment": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Online Registration / Allow guests to be unknown": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Apply constituent code": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Capture consent": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Collect participant attributes": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Online Registration / Edit or Redirect Confirmation Page": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Embed form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Fee - pay later": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Fee - pay now or free": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Hosted form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Individual can register": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Organization can register": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Send email notifications to internal staff": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Online Registration / Visual form designer": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants": [
+   "none",
+   "none",
+   ""
+  ],
+  "Day of Event / Participants / Assign seating group or seat number": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Participants / Attendance status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Custom fields": [
+   "complete",
+   "2027",
+   "24a2deefe923"
+  ],
+  "Day of Event / Participants / Export participant list": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Filter participant list": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Individual registration": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Invitation status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Link existing gift to registration fee": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Multi-Event Registration": [
+   "complete",
+   "2027",
+   "37cfed9481d6"
+  ],
+  "Day of Event / Participants / Online Data Review": [
+   "complete",
+   "complete",
+   "ec31b51ca544"
+  ],
+  "Day of Event / Participants / Participant status": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Participants / Participation level": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Print nametags": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Participants / Record additional donation": [
+   "complete",
+   "partially",
+   ""
+  ],
+  "Day of Event / Participants / Record speaker information": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Participants / Registration/RSVP status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Participants / Sponsor registration": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Participants / Sporting event information": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Participants / Travel/lodging information": [
+   "complete",
+   "supported-elsewhere",
+   ""
+  ],
+  "Day of Event / Participants / View participants in a list": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Planning": [
+   "none",
+   "none",
+   ""
+  ],
+  "Day of Event / Planning / Copy event record": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Planning / Create invitation list; report response": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Planning / Create/view calendar of events": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Planning / Inactivate event": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Day of Event / Planning / Seating": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Day of Event / Planning / Set capacity": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter": [
+   "none",
+   "none",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Actions": [
+   "partially",
+   "complete",
+   "45faefe1f0a0"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Assigned": [
+   "partially",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Assigned opportunities": [
+   "partially",
+   "complete",
+   "6bcbeb3c5c98"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Credited gifts": [
+   "partially",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Gifts to Other Organizations": [
+   "complete",
+   "complete",
+   "087e88f5c001"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / Unassigned constituents": [
+   "partially",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraiser (aka Solicitor) portfolio/workcenter / View of constituents requiring attention": [
+   "partially",
+   "complete",
+   "c7899d1a43f2"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence": [
+   "none",
+   "none",
+   "609f0e210a45"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Data validation workflows": [
+   "complete",
+   "planned",
+   "30272596c844"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Engagement strategies and automation rules": [
+   "complete",
+   "2027",
+   "db731aa62841"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Forecast and scenario planning": [
+   "complete",
+   "2027",
+   "26f850751d3c"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Goals dashboards": [
+   "complete",
+   "planned",
+   "b0889a856071"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / List enhancements": [
+   "complete",
+   "partially",
+   "e5862b158aa6"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Performance tracking": [
+   "complete",
+   "planned",
+   "1dd85ce2c795"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Prospect Insights": [
+   "complete",
+   "partially",
+   "dc0d912cc2c6"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Query and list backed insights": [
+   "complete",
+   "partially",
+   "6ec1d4ce0de0"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Recognition programs": [
+   "complete",
+   "2027",
+   "4373294dc5b5"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Research profiles": [
+   "complete",
+   "planned",
+   "30272596c844"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Fundraising Intelligence / Role-based Work centers": [
+   "complete",
+   "planned",
+   "12110012c8cb"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities": [
+   "none",
+   "none",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Actions": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Attachments": [
+   "complete",
+   "complete",
+   "694b1a36a339"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Custom Fields": [
+   "complete",
+   "complete",
+   "a23e1f618103"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Date rated & reason": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Delete": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Funding amounts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Fundraisers": [
+   "complete",
+   "complete",
+   "5719f3c383ae"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Gift type and likelihood": [
+   "complete",
+   "complete",
+   "1953fd29c840"
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Instrument": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Linked campaign or fund": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Status": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Fundraiser (aka Solicitor) portfolio/workcenter / Proposals/opportunities / Summary notes": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Acknowledgements and Receipts": [
+   "none",
+   "none",
+   ""
+  ],
+  "General / Acknowledgements and Receipts / Consolidated receipting": [
+   "complete",
+   "2027",
+   "6212cad37146"
+  ],
+  "General / Acknowledgements and Receipts / Gift acknowledgements": [
+   "complete",
+   "planned",
+   "6212cad37146"
+  ],
+  "General / Acknowledgements and Receipts / Gift receipting": [
+   "complete",
+   "complete",
+   "c9553fedb9ac"
+  ],
+  "General / Acknowledgements and Receipts / Giving statements": [
+   "complete",
+   "partially",
+   "c9553fedb9ac"
+  ],
+  "General / Acknowledgements and Receipts / International receipting": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Acknowledgements and Receipts / PDF receipts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Constituent forms (email sign up)": [
+   "none",
+   "none",
+   ""
+  ],
+  "General / Constituent forms (email sign up) / Capture name and email address": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Constituent forms (email sign up) / Customize Thank You message": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Constituent forms (email sign up) / Embed with code snippet": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Constituent forms (email sign up) / Style/brand form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email": [
+   "none",
+   "none",
+   "6ca92f41b6dc"
+  ],
+  "General / Email / Click links reporting": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Create list": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Drag and drop visual designer": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Email contacts in non-constituent records": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "General / Email / Email send performance reporting": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Insert biographical merge fields": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Insert giving merge fields": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Insert salutation/addressee merge fields": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Schedule email sends": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Set email fallback types": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Set sender and subject details (email envelope)": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Set target email type": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Start from templates": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Style/brand email": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / Email / Test message": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / General": [
+   "none",
+   "none",
+   ""
+  ],
+  "General / General / Acknowledge Contacts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / General / Acknowledgements - Automatically update receipt when updating gift amount": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / General / Acknowledgements - Create multi-acknowledgements using gift & constituent merge fields": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / General / Canadian receipting requirements": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / General / Cards": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "General / General / Consent - Add/Edit": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / General / History - View communication history": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "General / General / Mail Merge - Add/manage merge letter templates for gifts, actions, memberships, etc": [
+   "complete",
+   "2027",
+   "6225d2e38d83"
+  ],
+  "General / General / Phonathon forms": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "General / General / Quick letters": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / General / Reminder Report and Receipt Report": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail)": [
+   "none",
+   "none",
+   ""
+  ],
+  "General / Mail (direct mail) / Add attributes during mailings": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Address processing": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Appeals": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Appeals - Cards": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Appeals - Create mailed appeals w/ constituent & gift data (Direct Mail)": [
+   "complete",
+   "planned",
+   "1ca93fd78020"
+  ],
+  "General / Mail (direct mail) / Envelopes and labels": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Event place cards": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Honor/memorial acknowledgements": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Membership cards": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Membership renewal notices": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Name tags and place cards": [
+   "complete",
+   "planned",
+   "f72b4cac6eb8"
+  ],
+  "General / Mail (direct mail) / Pledge reminders": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Receipts and acknowledgements": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Reprint and reissue receipts": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Segmentation of mailing": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "General / Mail (direct mail) / Volunteer follow-up letters": [
+   "complete",
+   "2027",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms)": [
+   "none",
+   "none",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Analytics": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Canadian direct debit": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Confirmation email - customization": [
+   "complete",
+   "complete",
+   "0a14803eab8a"
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Consent": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Copy form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Custom fields": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Embed form via code snippet": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Gift comment field": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Link to appeal": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Link to campaign": [
+   "complete",
+   "undecided",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Link to fund": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Link to package": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Matching gifts": [
+   "complete",
+   "planned",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Mobile friendly": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Multi-currency": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Notificaiton email": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Organization gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / People matching - manual": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Pledges": [
+   "complete",
+   "complete",
+   "8fcbe64f35cb"
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Preview form": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Progress bar/thermometer": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Recurring gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Recurring gits - pick start date": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Split gifts": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Styling": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Support for currencies other than USD": [
+   "complete",
+   "never",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Support for donors from non-US countries": [
+   "complete",
+   "complete",
+   ""
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Support multiple currencies": [
+   "complete",
+   "complete",
+   "9ea28788ca49"
+  ],
+  "Online donations (Donation forms) / Online donations (Donation forms) / Tribute gifts": [
+   "complete",
+   "complete",
+   ""
+  ]
+ },
+ "version": 1
+}
