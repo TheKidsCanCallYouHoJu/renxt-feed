@@ -368,7 +368,8 @@ def build_notification(items, old_guids, page_url, mention=None, test=False):
 
     def heading(it):
         g = it["guid"]
-        updated = g.startswith("renxt-changelog-") and g.rsplit("-", 1)[0] in old_days
+        updated = (g.startswith("renxt-changelog-") and g not in (old_guids or ())
+                   and g.rsplit("-", 1)[0] in old_days)
         return it["title"] + (" (updated: more changes were added to this date)" if updated else "")
 
     if test:
