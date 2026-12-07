@@ -1,5 +1,5 @@
 {
- "changelog_sha": "94b7279abf25",
+ "changelog_sha": "4133002dd0af",
  "detected": [],
  "grid": {
   "Actions / Actions": [
@@ -2149,23 +2149,23 @@
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Comparison Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "be0affae79dd"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Cost Breakdown": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "962707e033ec"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Detail Report": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "c8572919bc5c"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Goal Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "0358ccedbbe3"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Performance Analysis": [
    "complete",
@@ -2174,33 +2174,33 @@
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Appeal Summary List": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "cd42f997a5a0"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Comparison Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "8e28d06f1df6"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Detail Report": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "eb988c55f914"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Fund Analysis Report": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "0b188315d6e7"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Gift Analysis": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "ef53855f0fdc"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Goal Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "437bc8328313"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Performance Analysis": [
    "complete",
@@ -2209,28 +2209,28 @@
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Progress Report": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "4465e0bb64b2"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Ranking Report": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "16cd813aca32"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Report": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "b819c74db2a9"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Status Report": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "5c482bd64898"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Campaign Summary List": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "49713d61aaa9"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Designation Comparison Report": [
    "complete",
@@ -2244,18 +2244,18 @@
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Comparison Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "143ee2113655"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Detail Report": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "7b5dee260425"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Goal Summary": [
    "complete",
-   "never",
-   ""
+   "planned-elsewhere",
+   "fed44e0623e1"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Performance Analysis": [
    "complete",
@@ -2264,12 +2264,12 @@
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Fund Summary List": [
    "complete",
-   "never",
-   ""
+   "supported-elsewhere",
+   "b1d6eb54fd3b"
   ],
   "Custom reports / Standard Reports / Campaign, fund, appeal reports / Pivot Report": [
    "complete",
-   "never",
+   "supported-elsewhere",
    ""
   ],
   "Custom reports / Standard Reports / Demographical and statistical reports": [
@@ -3130,7 +3130,7 @@
   "Day of Event / Participants / Participant status": [
    "complete",
    "supported-elsewhere",
-   ""
+   "638e9e75574e"
   ],
   "Day of Event / Participants / Participation level": [
    "complete",
