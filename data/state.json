@@ -1,5 +1,5 @@
 {
- "changelog_sha": "4133002dd0af",
+ "changelog_sha": "b67d9da97378",
  "detected": [],
  "grid": {
   "Actions / Actions": [
@@ -1784,7 +1784,7 @@
   ],
   "Custom reports / Exports / Add/Edit": [
    "complete",
-   "planned",
+   "complete",
    ""
   ],
   "Custom reports / Exports / Basic list export": [
@@ -1794,17 +1794,17 @@
   ],
   "Custom reports / Exports / Convert existing database view exports": [
    "complete",
-   "planned",
+   "2027",
    ""
   ],
   "Custom reports / Exports / Export categories": [
    "complete",
-   "planned",
+   "complete",
    ""
   ],
   "Custom reports / Exports / Export format: MDB": [
    "complete",
-   "undecided",
+   "2027",
    ""
   ],
   "Custom reports / Exports / Export formats: CSV, XLXS": [
@@ -1824,12 +1824,12 @@
   ],
   "Custom reports / Exports / Field-level criteria to export the same field with multiple filters": [
    "complete",
-   "planned",
+   "complete",
    ""
   ],
   "Custom reports / Exports / Head of household processing": [
    "complete",
-   "partially",
+   "complete",
    ""
   ],
   "Custom reports / Exports / Mail merge through export": [
@@ -1839,12 +1839,12 @@
   ],
   "Custom reports / Exports / Rename column headers": [
    "complete",
-   "planned",
+   "complete",
    ""
   ],
   "Custom reports / Exports / Summary information": [
    "complete",
-   "planned",
+   "complete",
    ""
   ],
   "Custom reports / Query and lists": [
@@ -1884,7 +1884,7 @@
   ],
   "Custom reports / Query and lists / Export file as MDB format": [
    "complete",
-   "planned",
+   "2027",
    ""
   ],
   "Custom reports / Query and lists / Export in formats other than csv": [
