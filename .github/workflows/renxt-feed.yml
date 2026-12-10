@@ -3,7 +3,7 @@ name: Update RE NXT features feed
 on:
   schedule:
     # 5:00 AM and 5:00 PM Eastern; GitHub adjusts for daylight saving time.
-    # Scheduled runs can start a few minutes late when GitHub is busy.
+    # GitHub may start scheduled runs late (sometimes hours) when it is busy.
     - cron: "0 5,17 * * *"
       timezone: "America/New_York"
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
@@ -28,9 +28,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}feed.xml
     steps:
       - uses: actions/checkout@v6
 
@@ -74,6 +71,26 @@ jobs:
         with:
           path: docs
 
+  # Publishing runs as its own job (GitHub's recommended setup), so the package
+  # from the job above is fully registered before this job asks for it.
+  publish:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}feed.xml
+    steps:
       - name: Publish to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait a minute if GitHub wasn't ready
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publish to GitHub Pages (second try)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
